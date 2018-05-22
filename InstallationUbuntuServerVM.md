@@ -1,1 +1,1 @@
-#Welcome to the FrameworkCI_TestsOpenfactory wiki!
+# INSTALLATION D'UBUNTU SERVEUR SUR UNE MACHINE VIRTUELLE
