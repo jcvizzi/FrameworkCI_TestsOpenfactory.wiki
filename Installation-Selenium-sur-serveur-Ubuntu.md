@@ -10,7 +10,7 @@ Selenium a besoin d'une interface bureau (lxde-core pour une version allégée p
 >sudo apt-get install lxde-core -y
 >
 >### #Installer le serveur vnc qui installe xserver and nous facilite l'accès au serveur.
->apt-get install xorg tightvncserver -y
+>sudo apt-get install xorg tightvncserver -y
 >
 >### #Installer firefox qui va être utilisé pour les tests selenium
 >sudo apt-get install firefox -y
@@ -19,7 +19,7 @@ Selenium a besoin d'une interface bureau (lxde-core pour une version allégée p
 >sudo apt-get install openjdk-8-jre -y
 >
 >### #Installer php pour nos tests qui seront écrit en PHP
->sudo apt-get install php7.2-cli php7.2-curl php7.2-zip php7.2-mbstring -y
+>sudo apt-get install php7.2-cli php7.2-curl php7.2-zip
 >
 >### #Installer le pilote de firefox ([dernière version](https://github.com/mozilla/geckodriver/releases)) que les tests utiliseront pour firefox
 >wget https://github.com/mozilla/geckodriver/releases/download/v0.20.1/geckodriver-v0.20.1-linux64.tar.gz  
