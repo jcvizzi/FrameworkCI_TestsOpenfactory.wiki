@@ -15,8 +15,8 @@ Selenium a besoin d'une interface bureau (lxde-core pour une version allégée p
 >### #Installer firefox qui va être utilisé pour les tests selenium
 >sudo apt-get install firefox -y
 >
->### #Installer java nécessaire au fonctionnement de selenium
->sudo apt-get install openjdk-8-jre -y
+>### #Installer java 11 nécessaire au fonctionnement de selenium - _déjà intégré à Ubuntu Server 18.04_
+> sudo apt-get install openjdk-11-jre -y  
 >
 >### #Installer php pour nos tests qui seront écrit en PHP
 >sudo apt-get install php7.2-cli php7.2-curl php7.2-zip
@@ -25,7 +25,7 @@ Selenium a besoin d'une interface bureau (lxde-core pour une version allégée p
 >wget https://github.com/mozilla/geckodriver/releases/download/v0.20.1/geckodriver-v0.20.1-linux64.tar.gz  
 >tar --extract --gzip --file gecko*  
 >sudo mv -i geckodriver /usr/bin/.  
->
+>rm geckodriver-v0.20.1-linux64.tar.gz
 >
 _A vérifier : il doit être possible de télécharger Lubuntu qui contient par défaut lxde ce qui évite l'installation de lxde séparément._
 >
@@ -35,21 +35,19 @@ _A vérifier : il doit être possible de télécharger Lubuntu qui contient par 
 > cd Desktop  
 > mkdir selenium  
 > cd selenium  
-> wget [http://selenium-release.storage.googleapis.com/3.12/selenium-server-standalone-3.12.0.jar](http://selenium-release.storage.googleapis.com/3.12/selenium-server-standalone-3.12.0.jar)  
+> wget http://selenium-release.storage.googleapis.com/3.12/selenium-server-standalone-3.12.0.jar  
 
-_Pour une version à jour voir [https://www.seleniumhq.org/download/](https://www.seleniumhq.org/download/)_  
+_Pour une version à jour voir https://www.seleniumhq.org/download/_  
 
 >### #Installer le pilote web php de Facebook  
 > composer require facebook/webdriver  
 >  
->### #Installer Java 11 - _déjà intégré à Ubuntu Server 18.04_  
-> sudo apt-get install openjdk-11-jre -y  
 >
 >### #Lancer le serveur standalone de Sélénium
 > java -jar selenium-server-standalone-3.12.0.jar
 >
 _Inutile d'utiliser l'option -enablePassThrough false ([https://github.com/SeleniumHQ/selenium/issues/5385](https://github.com/SeleniumHQ/selenium/issues/5385)) car elle a été abandonnée à partir de la version 3.9 de Selenium. Elle permettait d'utiliser le langage W3C._  
-_Selenium est en marche et utilise le port 4444._
+_Selenium est en marche et utilise par défaut le port 4444._
 
 
 ## Sources
