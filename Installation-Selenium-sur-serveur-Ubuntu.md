@@ -19,7 +19,7 @@ Selenium a besoin d'une interface bureau (lxde-core pour une version allégée p
 > sudo apt-get install openjdk-11-jre -y  
 >
 >### #Installer php pour nos tests qui seront écrit en PHP
->sudo apt-get install php7.2-cli php7.2-curl php7.2-zip
+>sudo apt-get install php7.2-cli php7.2-curl php7.2-zip php7.2-mbstring
 >
 >### #Installer le pilote de firefox ([dernière version](https://github.com/mozilla/geckodriver/releases)) que les tests utiliseront pour firefox
 >wget https://github.com/mozilla/geckodriver/releases/download/v0.20.1/geckodriver-v0.20.1-linux64.tar.gz  
