@@ -52,31 +52,37 @@ _Selenium est en marche et utilise par défaut le port 4444._
 
 ## Sources
  * http://blog.programster.org/getting-started-with-selenium-testing-using-ph
- * [http://blog.programster.org/configuring-headless-server-for-selenium-testing
- * [https://doc.ubuntu-fr.org/lxde
- * [https://knowledgelayer.softlayer.com/learning/tightvnc-server-ubuntu-1604
- * [https://stackoverflow.com/questions/49507160/how-to-install-jdk-10-under-ubuntu](https://stackoverflow.com/questions/49507160/how-to-install-jdk-10-under-ubuntu)
- * [https://www.swtestacademy.com/selenium-webdriver-api/](https://www.swtestacademy.com/selenium-webdriver-api/)
- * [https://www.mindmeister.com/fr/280141421/selenium-2-webdriver-commands](https://www.mindmeister.com/fr/280141421/selenium-2-webdriver-commands)
+ * http://blog.programster.org/configuring-headless-server-for-selenium-testing
+ * https://doc.ubuntu-fr.org/lxde
+ * https://knowledgelayer.softlayer.com/learning/tightvnc-server-ubuntu-1604
+ * https://stackoverflow.com/questions/49507160/how-to-install-jdk-10-under-ubuntu
+ * https://www.swtestacademy.com/selenium-webdriver-api/
+ * https://www.mindmeister.com/fr/280141421/selenium-2-webdriver-commands
 > _Selenium 2 WebDriver Commands_  
- * [https://github.com/facebook/php-webdriver/blob/community/README.md](https://github.com/facebook/php-webdriver/blob/community/README.md)
- * [https://facebook.github.io/php-webdriver/1.1.0/Facebook/WebDriver.html](https://facebook.github.io/php-webdriver/1.1.0/Facebook/WebDriver.html)
+ * https://github.com/facebook/php-webdriver/blob/community/README.md
+ * https://facebook.github.io/php-webdriver/1.1.0/Facebook/WebDriver.html
 > _Fonctions de l'API webdriver_  
- * [https://gist.github.com/aczietlow/7c4834f79a7afd920d8f](https://gist.github.com/aczietlow/7c4834f79a7afd920d8f)
+ * https://gist.github.com/aczietlow/7c4834f79a7afd920d8f
 > _Utilisation des fonctions de l'API webdriver_
 
 ## # Autre pilote php pour Selenium
 ## Sources
- * [https://stackoverflow.com/questions/39719367/how-to-setup-and-run-selenium-with-phpstorm](https://stackoverflow.com/questions/39719367/how-to-setup-and-run-selenium-with-phpstorm)
- * [https://github.com/minkphp/docs/blob/master/index.rst](https://github.com/minkphp/docs/blob/master/index.rst)
- * [https://medium.com/@blanselle/le-combo-behat-mink-selenium-pour-tester-son-application-symfony-6248043eb3d9](https://medium.com/@blanselle/le-combo-behat-mink-selenium-pour-tester-son-application-symfony-6248043eb3d9)
- * [https://www.youtube.com/watch?v=MZ4laramYNs](https://www.youtube.com/watch?v=MZ4laramYNs)
+ * https://stackoverflow.com/questions/39719367/how-to-setup-and-run-selenium-with-phpstorm
+ * https://github.com/minkphp/docs/blob/master/index.rst
+ * https://medium.com/@blanselle/le-combo-behat-mink-selenium-pour-tester-son-application-symfony-6248043eb3d9
+ * https://www.youtube.com/watch?v=MZ4laramYNs
  * https://www.youtube.com/watch?v=554KH7Ok1tA
 
 
 ## 3. Installer le WebDriver Selenium en Python  
->### #Créer un dossier "selenium" dans "Desktop"  
-> cd Desktop  
+>### #Installer pip  
+> sudo apt install pip  
+>### #Installer le pilote Python  
+> pip install -U selenium
+>### #Ne pas oublier d'installer le geckodriver pour Mozilla
+> cf. 2.
+
+  
 
 ## Sources
  * https://pypi.org/project/selenium/
