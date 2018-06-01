@@ -47,14 +47,14 @@ _Pour une version à jour voir https://www.seleniumhq.org/download/_
 > java -jar selenium-server-standalone-3.12.0.jar
 >
 _Inutile d'utiliser l'option -enablePassThrough false ([https://github.com/SeleniumHQ/selenium/issues/5385](https://github.com/SeleniumHQ/selenium/issues/5385)) car elle a été abandonnée à partir de la version 3.9 de Selenium. Elle permettait d'utiliser le langage W3C._  
-_Selenium est en marche et utilise par défaut le port 4444._
-
+_Selenium est en marche et utilise par défaut le port 4444._  
+**Problème non résolu a "PHP Fatal error: Uncaught Facebook\WebDriver\Exception\UnknownCommandException: POST /session/0ed99b52-lf98-46d7-8f2c-ddc8a8057020/element//click"**  
 
 ## Sources
- * [http://blog.programster.org/getting-started-with-selenium-testing-using-php](http://blog.programster.org/getting-started-with-selenium-testing-using-php)
- * [http://blog.programster.org/configuring-headless-server-for-selenium-testing](http://blog.programster.org/configuring-headless-server-for-selenium-testing)
- * [https://doc.ubuntu-fr.org/lxde](https://doc.ubuntu-fr.org/lxde)
- * [https://knowledgelayer.softlayer.com/learning/tightvnc-server-ubuntu-1604](https://knowledgelayer.softlayer.com/learning/tightvnc-server-ubuntu-1604)
+ * http://blog.programster.org/getting-started-with-selenium-testing-using-ph
+ * [http://blog.programster.org/configuring-headless-server-for-selenium-testing
+ * [https://doc.ubuntu-fr.org/lxde
+ * [https://knowledgelayer.softlayer.com/learning/tightvnc-server-ubuntu-1604
  * [https://stackoverflow.com/questions/49507160/how-to-install-jdk-10-under-ubuntu](https://stackoverflow.com/questions/49507160/how-to-install-jdk-10-under-ubuntu)
  * [https://www.swtestacademy.com/selenium-webdriver-api/](https://www.swtestacademy.com/selenium-webdriver-api/)
  * [https://www.mindmeister.com/fr/280141421/selenium-2-webdriver-commands](https://www.mindmeister.com/fr/280141421/selenium-2-webdriver-commands)
@@ -66,14 +66,24 @@ _Selenium est en marche et utilise par défaut le port 4444._
 > _Utilisation des fonctions de l'API webdriver_
 
 ## # Autre pilote php pour Selenium
-
-
 ## Sources
  * [https://stackoverflow.com/questions/39719367/how-to-setup-and-run-selenium-with-phpstorm](https://stackoverflow.com/questions/39719367/how-to-setup-and-run-selenium-with-phpstorm)
  * [https://github.com/minkphp/docs/blob/master/index.rst](https://github.com/minkphp/docs/blob/master/index.rst)
  * [https://medium.com/@blanselle/le-combo-behat-mink-selenium-pour-tester-son-application-symfony-6248043eb3d9](https://medium.com/@blanselle/le-combo-behat-mink-selenium-pour-tester-son-application-symfony-6248043eb3d9)
  * [https://www.youtube.com/watch?v=MZ4laramYNs](https://www.youtube.com/watch?v=MZ4laramYNs)
  * https://www.youtube.com/watch?v=554KH7Ok1tA
+
+
+## 3. Installer le WebDriver Selenium en Python  
+>### #Créer un dossier "selenium" dans "Desktop"  
+> cd Desktop  
+
+## Sources
+ * https://pypi.org/project/selenium/
+ * http://seleniumhq.github.io/selenium/docs/api/py/index.html
+ * http://seleniumhq.github.io/selenium/docs/api/py/index.html#use-the-source-luke
+
+
 
 
 
