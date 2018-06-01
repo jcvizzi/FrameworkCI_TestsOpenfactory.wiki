@@ -75,13 +75,12 @@ _Selenium est en marche et utilise par défaut le port 4444._
 
 
 ## 3. Installer le WebDriver Selenium en Python  
+>_En conservant la configuration précédente :_
 >### #Installer pip  
 > sudo apt install pip  
 >### #Installer le pilote Python  
-> pip install -U selenium
->### #Ne pas oublier d'installer le geckodriver pour Mozilla
-> cf. 2.
-
+> pip install -U selenium  
+> _Vous trouverez des petits tests dans la documentation_
   
 
 ## Sources
