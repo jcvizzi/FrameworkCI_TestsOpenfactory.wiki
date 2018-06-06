@@ -87,8 +87,40 @@ _Selenium est en marche et utilise par défaut le port 4444._
  * https://pypi.org/project/selenium/
  * http://seleniumhq.github.io/selenium/docs/api/py/index.html
  * http://seleniumhq.github.io/selenium/docs/api/py/index.html#use-the-source-luke
+ * http://selenium-python.readthedocs.io/
+ *  https://seleniumhq.github.io/selenium/docs/api/py/webdriver_support/selenium.webdriver.support.expected_conditions.html
+ * https://www.testingexcellence.com/css-selectors-selenium-webdriver/
+ * https://stackoverflow.com/questions/21350605/python-selenium-click-on-button
+ * https://stackoverflow.com/questions/15397483/how-do-i-set-browser-width-and-height-in-selenium-webdriver
+ * https://www.testingexcellence.com/css-selectors-selenium-webdriver/
+ * http://www.seleniumeasy.com/selenium-tutorials/css-selectors-tutorial-for-selenium-with-examples
+ * http://artoftesting.com/automationTesting/css-selector-in-selenium-webdriver.html
+> _Pour trouver un élément dans une liste
+ * https://www.youtube.com/watch?v=2t7HwIXlMDs
+> _Pour créer des exceptions avec Selenium
+ * https://www.linkedin.com/pulse/selenium-using-python-how-locate-element-web-page-when-swaraj-shimpi/
+ * http://indexerror.net/2367/comment-selectionner-avec-selenium-python-terme-exact-dans
+ * https://pythonspot.com/selenium-click-button/
+ * https://sqa.stackexchange.com/questions/29149/how-to-find-element-with-find-element-by-xpath-multiple-names-selenium
+ * https://stackoverflow.com/questions/29361133/expected-conditions-with-selenium
+ * https://stackoverflow.com/questions/24011125/selenium-python-for-loop
+ * https://stackoverflow.com/questions/35656110/python-selenium-if-string-contains-exact-match
+ * https://stackoverflow.com/questions/15985339/how-do-i-get-current-url-in-selenium-webdriver-2-python
 
 
+## 4. Installer un service d'envoi de mails sous Ubuntu 18.04 : Postfix  
+>  sudo apt install postfix  
+>  __The user interface will be displayed. On each screen, select the following values:__  
+>  Internet Site  
+>  mail.example.com  
+>  steve  
+>  mail.example.com, localhost.localdomain, localhost  
+>  No  
+>  127.0.0.0/8 [::ffff:127.0.0.0]/104 [::1]/128 192.168.0.0/24  
+>  0  
+>  +  
+>  all  
 
-
-
+## Sources
+ * https://help.ubuntu.com/lts/serverguide/postfix.html.en
+ * https://help.ubuntu.com/lts/serverguide/certificates-and-security.html.en
