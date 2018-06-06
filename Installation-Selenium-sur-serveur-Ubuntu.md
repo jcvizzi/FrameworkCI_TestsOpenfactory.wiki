@@ -107,8 +107,14 @@ _Selenium est en marche et utilise par défaut le port 4444._
  * https://stackoverflow.com/questions/35656110/python-selenium-if-string-contains-exact-match
  * https://stackoverflow.com/questions/15985339/how-do-i-get-current-url-in-selenium-webdriver-2-python
 
+## 4. Enregistrer les résultats de tests et rendre compte des erreurs  
+>  
 
-## 4. Installer un service d'envoi de mails sous Ubuntu 18.04 : Postfix  
+## Sources
+ * https://community.microfocus.com/borland/test/silk_test/b/weblog/posts/advanced-logging-for-your-selenium-tests-with-python
+
+
+## Annexe. Installer un service d'envoi de mails sous Ubuntu 18.04 : Postfix  
 >  sudo apt install postfix  
 >  __The user interface will be displayed. On each screen, select the following values:__  
 >  Internet Site  
