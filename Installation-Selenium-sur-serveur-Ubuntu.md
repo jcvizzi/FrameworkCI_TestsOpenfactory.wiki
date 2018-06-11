@@ -7,7 +7,8 @@ Selenium a besoin d'une interface bureau (lxde-core pour une version allégée p
 >### #Mettre à jour le serveur
 >sudo apt update && sudo apt dist-upgrade -y
 >
->sudo apt-get install lxde-core -y
+>### #Installer le bureau, un des plus légers, lxde
+>sudo apt-get install lxdm lxde-core xfonts-base xserver-xorg
 >
 >### #Installer le serveur vnc qui installe xserver and nous facilite l'accès au serveur.
 >sudo apt-get install xorg tightvncserver -y
