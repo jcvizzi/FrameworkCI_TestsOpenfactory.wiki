@@ -113,6 +113,22 @@ _Selenium est en marche et utilise par défaut le port 4444._
 ## Sources
  * https://community.microfocus.com/borland/test/silk_test/b/weblog/posts/advanced-logging-for-your-selenium-tests-with-python
 
+## 5. Définition des fonctions utiles aux tests  
+
+
+
+## # Sources  
+ * http://www.python-simple.com/python-modules-autres/date-et-temps.php
+ * https://www.science-emergence.com/Articles/Obtenir-la-date-et-lheure-courante-avec-python/
+ * http://www.pythonforbeginners.com/files/with-statement-in-python
+ * https://programminghistorian.org/en/lessons/working-with-text-files
+ * https://stackoverflow.com/questions/9284507/create-text-document-python
+ * http://apprendre-python.com/page-apprendre-creer-fonction-en-python
+ * http://www.pythonforbeginners.com/files/reading-and-writing-files-in-python
+ * http://www.courspython.com/fonctions.html
+
+
+
 
 ## Annexe. Installer un service d'envoi de mails sous Ubuntu 18.04 : Postfix  
 >  sudo apt install postfix  
