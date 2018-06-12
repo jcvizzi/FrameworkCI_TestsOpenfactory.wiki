@@ -2,25 +2,19 @@
 
 ## 1. Préparer l'envionnemement de travail de Jenkins
 
-> _Nous avons besoin d'une interface bureau (lxde-core pour une version allégée pour Ubuntu), d'un accès réseau facilitant la prise en main via la souris et le clavier (TightVNC), d'un navigateur (firefox) et de Java pour fonctionner. Aussi, il nous faut lancer le script suivant :  
+> _Nous avons besoin de le mettre en réseau par pont pour que le serveur virtuel ait sa propre ip et autorise l'entrée et la sortie via http (vérification par ping, 8.8.8.8 int.-->ext. et ip serveur (10.xx.xx.xx) ext. --> int.). Puis, il nous faut lancer le script suivant :  
 > #! /bin/bash
 
 >### #Mettre à jour le serveur  
 >sudo apt update && sudo apt dist-upgrade -y  
 >  
->### #Installer le bureau, un des plus légers, lxde  
-> sudo apt-get install lxdm lxde-core xfonts-base xserver-xorg  
-> _INUTILE ?_  
->  
 >### #Installer le serveur vnc qui installe xserver and nous facilite l'accès au serveur.  
 >sudo apt-get install xorg tightvncserver -y  
+> _Utilité non démontrée...._
 >  
->### #Installer firefox qui va être utilisé pour les tests selenium  
->sudo apt-get install firefox -y
->  
->### #Installer java 8 nécessaire au fonctionnement de selenium - _déjà intégré à Ubuntu Server 18.04_
+>### #Installer java 8 nécessaire au fonctionnement de Jenkins - _déjà intégré à Ubuntu Server 18.04_
 > sudo apt-get install openjdk-8-jre -y  
-> _Pour information,_ https://jenkins.io/blog/2018/06/08/jenkins-java10-hackathon/  
+> _Pour information,_ https://jenkins.io/blog/2018/06/08/jenkins-java10-hackathon/. Dans l'attente d'un développement de Jenkins compatible avec OpenJDK 11, le retirer du serveur pour éviter sa mise à jour.  
 >  
 >### #Ajouter la clé pour le repository de Jenkins
 > wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -
