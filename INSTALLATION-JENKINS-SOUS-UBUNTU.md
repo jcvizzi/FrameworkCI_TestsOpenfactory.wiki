@@ -34,6 +34,7 @@
 >### #Vérifier le lancement  
 > systemctl status jenkins  
 >  
+>### #Accéder à votre serveur virtuel via un navigateur de la machine hôte et le port 8080 pour ouvrir Jenkins
 
 ## # Sources
  * https://wiki.jenkins.io/display/JENKINS/Installing+Jenkins+on+Ubuntu
@@ -41,3 +42,4 @@
  * https://pkg.jenkins.io/debian-stable/
  * https://linuxconfig.org/how-to-install-java-on-ubuntu-18-04-bionic-beaver-linux
  * https://doc.ubuntu-fr.org/systemd
+ * https://wiki.jenkins.io/display/JENKINS/Installing+Jenkins#InstallingJenkins-InstallationWizard
