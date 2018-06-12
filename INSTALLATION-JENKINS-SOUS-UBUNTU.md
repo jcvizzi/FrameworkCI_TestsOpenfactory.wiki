@@ -34,9 +34,16 @@
 >### #Récupérer le mot de passe administrateur généré pendant l'installation
 > sudo cat /var/lib/jenkins/secrets/initialAdminPassword
 >  
+>### #Démarrer Jenkins  
+> systemctl start jenkins  
+>  
+>### #Vérifier le lancement  
+> systemctl status jenkins  
+>  
 
 ## # Sources
  * https://wiki.jenkins.io/display/JENKINS/Installing+Jenkins+on+Ubuntu
  * https://jenkins.io/doc/book/installing/#debian-ubuntu
  * https://pkg.jenkins.io/debian-stable/
  * https://linuxconfig.org/how-to-install-java-on-ubuntu-18-04-bionic-beaver-linux
+ * https://doc.ubuntu-fr.org/systemd
