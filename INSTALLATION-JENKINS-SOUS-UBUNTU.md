@@ -25,6 +25,15 @@
 >### #Installer Jenkins
 > sudo apt install jenkins
 >  
+>### #Installer Python
+> $ sudo apt-get install python -y
+>  
+>### #Installer Python-pip
+> sudo apt-get install python-pip -y
+>  
+>### #Installer Python-Jenkins
+> sudo pip install python-jenkins
+>  
 >### #Récupérer le mot de passe administrateur généré pendant l'installation
 > sudo cat /var/lib/jenkins/secrets/initialAdminPassword
 >  
@@ -42,4 +51,8 @@
  * https://pkg.jenkins.io/debian-stable/
  * https://linuxconfig.org/how-to-install-java-on-ubuntu-18-04-bionic-beaver-linux
  * https://doc.ubuntu-fr.org/systemd
+ * https://python-jenkins.readthedocs.io/en/latest/
+ * http://python-jenkins.readthedocs.io/en/latest/api.html
+ * http://www.alexconrad.org/2011/10/jenkins-and-python.html
+ * https://jenkins.io/solutions/python/
  * https://wiki.jenkins.io/display/JENKINS/Installing+Jenkins#InstallingJenkins-InstallationWizard
