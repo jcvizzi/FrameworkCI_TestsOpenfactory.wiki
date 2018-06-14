@@ -62,3 +62,9 @@
  * https://plugins.jenkins.io/
  * https://www.blazemeter.com/blog/top-jenkins-plugins-you-cant-miss-in-2018
  * http://morschi.com/2015/07/22/setup-jenkins-to-build-python-projects-with-tests/
+
+## 2. Premiers tests  
+> fichierTest.py et testScript1.sh
+
+## # Sources
+ * https://tara.com.np/my-first-hello-world-python-script-build-running-on-jenkins/
