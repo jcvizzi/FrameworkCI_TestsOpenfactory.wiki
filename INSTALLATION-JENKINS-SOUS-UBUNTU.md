@@ -46,13 +46,19 @@
 >### #Accéder à votre serveur virtuel via un navigateur de la machine hôte et le port 8080 pour ouvrir Jenkins
 
 ## # Sources
+ * https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-install-jenkins-on-ubuntu-18-04-bionic-beaver/
  * https://wiki.jenkins.io/display/JENKINS/Installing+Jenkins+on+Ubuntu
  * https://jenkins.io/doc/book/installing/#debian-ubuntu
  * https://pkg.jenkins.io/debian-stable/
+ * https://pkg.jenkins.io/debian/
  * https://linuxconfig.org/how-to-install-java-on-ubuntu-18-04-bionic-beaver-linux
+ * https://www.digitalocean.com/community/tutorials/how-to-install-jenkins-on-ubuntu-16-04
+ * https://medium.com/dev-blogs/step-by-step-guide-to-install-jenkins-on-ubuntu-16-04-fba5f32ed402
  * https://doc.ubuntu-fr.org/systemd
  * https://python-jenkins.readthedocs.io/en/latest/
- * http://python-jenkins.readthedocs.io/en/latest/api.html
  * http://www.alexconrad.org/2011/10/jenkins-and-python.html
  * https://jenkins.io/solutions/python/
  * https://wiki.jenkins.io/display/JENKINS/Installing+Jenkins#InstallingJenkins-InstallationWizard
+ * https://plugins.jenkins.io/
+ * https://www.blazemeter.com/blog/top-jenkins-plugins-you-cant-miss-in-2018
+ * http://morschi.com/2015/07/22/setup-jenkins-to-build-python-projects-with-tests/
