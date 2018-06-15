@@ -28,8 +28,20 @@
 >### #Installer Python
 > $ sudo apt-get install python -y
 >  
->### #Installer Python-pip
-> sudo apt-get install python-pip -y
+>### #Installer Python3-pip
+> sudo apt-get install python3-pip -y
+>  
+>### #Installer virtualenv  
+> sudo apt install virtualenv  
+>  
+>### #Créer un nouvel environnement virtuel pour Python3
+> virtualenv -p python3 myvenv  
+>  
+>### #Activer le nouvel environnement myvenv
+> source myvenv/bin/activate  
+>  
+>### #Installer requests avec pip3  
+> pip3 install requests  
 >  
 >### #Installer Python-Jenkins
 > sudo pip install python-jenkins
