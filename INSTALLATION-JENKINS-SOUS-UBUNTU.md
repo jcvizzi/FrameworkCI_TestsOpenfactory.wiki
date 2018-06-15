@@ -28,21 +28,6 @@
 >### #Installer Python
 > $ sudo apt-get install python -y
 >  
->### #Installer Python3-pip
-> sudo apt-get install python3-pip -y
->  
->### #Installer virtualenv  
-> sudo apt install virtualenv  
->  
->### #Créer un nouvel environnement virtuel pour Python3
-> virtualenv -p python3 myvenv  
->  
->### #Activer le nouvel environnement myvenv (pour désactiver, deactivate myvenv)
-> source myvenv/bin/activate  
->  
->### #Installer requests avec pip3  
-> pip3 install requests  
->  
 >### #Installer Python-Jenkins
 > sudo pip install python-jenkins
 >  
@@ -86,6 +71,21 @@ Paramétrer et créer votre utilisateur administrateur.
  * https://jenkins-le-guide-complet.github.io/html/book.html
 
 ## 3. Premiers tests (suite)  
+>### #Installer virtualenv  
+> sudo apt install virtualenv  
+>  
+>### #Créer un nouvel environnement virtuel pour Python3
+> virtualenv -p python3 myvenv  
+>  
+>### #Activer le nouvel environnement myvenv (pour désactiver, deactivate myvenv)
+> source myvenv/bin/activate  
+>  
+>### #Installer Python3-pip
+> sudo apt-get install python3-pip -y
+>  
+>### #Installer requests avec pip3  
+> pip3 install requests  
+>  
 > Création d'un item, nouveau projet, jenkinsFileExample1
 > Github/branch : https://github.com/jcvizzi/FrameworkCI_TestsOpenfactory.git, example1Branch
 > example1.py  
