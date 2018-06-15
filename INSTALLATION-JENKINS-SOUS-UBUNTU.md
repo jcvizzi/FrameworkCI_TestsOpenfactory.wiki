@@ -37,7 +37,7 @@
 >### #Créer un nouvel environnement virtuel pour Python3
 > virtualenv -p python3 myvenv  
 >  
->### #Activer le nouvel environnement myvenv
+>### #Activer le nouvel environnement myvenv (pour désactiver, deactivate myvenv)
 > source myvenv/bin/activate  
 >  
 >### #Installer requests avec pip3  
