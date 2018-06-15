@@ -64,7 +64,8 @@
  * http://morschi.com/2015/07/22/setup-jenkins-to-build-python-projects-with-tests/
 
 ## 2. Premiers tests  
-> fichierTest.py et testScript1.sh
+> Pour commencer avec Jenkins, ouvrir dans votre client, un navigateur avec l'ip serveur et le port 8080. Exemple: http://http://192.168.0.218:8080. Puis, se connecter avec votre identifiant et la clé administrateur.  
+> fichierTest.py et testScript1.sh  
 
 ## # Sources
  * https://tara.com.np/my-first-hello-world-python-script-build-running-on-jenkins/
