@@ -44,6 +44,9 @@
 > systemctl status jenkins  
 >  
 >### #Accéder à votre serveur virtuel via un navigateur de la machine hôte et le port 8080 pour ouvrir Jenkins
+> Pour commencer avec Jenkins, ouvrir dans votre client hôte, un navigateur avec l'ip serveur et le port 8080. Exemple: http://http://192.168.0.218:8080. Puis, se connecter avec votre identifiant et la clé administrateur.
+Paramétrer et créer votre utilisateur administrateur.  
+
 
 ## # Sources
  * https://www.serverlab.ca/tutorials/linux/administration-linux/how-to-install-jenkins-on-ubuntu-18-04-bionic-beaver/
@@ -64,7 +67,6 @@
  * http://morschi.com/2015/07/22/setup-jenkins-to-build-python-projects-with-tests/
 
 ## 2. Premiers tests  
-> Pour commencer avec Jenkins, ouvrir dans votre client, un navigateur avec l'ip serveur et le port 8080. Exemple: http://http://192.168.0.218:8080. Puis, se connecter avec votre identifiant et la clé administrateur.  
 > fichierTest.py et testScript1.sh  
 
 ## # Sources
