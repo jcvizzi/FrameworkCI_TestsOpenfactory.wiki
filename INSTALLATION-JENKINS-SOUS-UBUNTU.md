@@ -71,3 +71,18 @@ Paramétrer et créer votre utilisateur administrateur.
 
 ## # Sources
  * https://tara.com.np/my-first-hello-world-python-script-build-running-on-jenkins/
+ * https://jenkins-le-guide-complet.github.io/html/book.html
+
+## 3. Premiers tests (suite)  
+> Création d'un item, nouveau projet, jenkinsFileExample1
+> Github/branch : https://github.com/jcvizzi/FrameworkCI_TestsOpenfactory.git, example1Branch
+> example1.py  
+
+
+## # Sources
+
+## 3. Gestion des vues  
+> Créer ses propres vues
+
+## # Sources
+ * http://www.jouvinio.net/wiki/index.php/Gestion_des_vues_Jenkins
