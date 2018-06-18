@@ -95,8 +95,14 @@ Paramétrer et créer votre utilisateur administrateur.
  * https://www.twilio.com/blog/2016/12/http-requests-in-python-3.html
  * https://stackoverflow.com/questions/990754/how-to-leave-exit-deactivate-a-python-virtualenv
 
-## 3. Gestion des vues  
-> Créer ses propres vues
+## 3. Pipeline  
+> Créer ses propres vues  
+
+## # Sources
+ * https://jenkins.io/doc/book/pipeline/getting-started/
+
+## 4. Gestion des vues  
+> Créer ses propres vues  
 
 ## # Sources
  * http://www.jouvinio.net/wiki/index.php/Gestion_des_vues_Jenkins
