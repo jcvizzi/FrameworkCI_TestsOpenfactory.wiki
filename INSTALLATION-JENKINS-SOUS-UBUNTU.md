@@ -62,6 +62,7 @@ Paramétrer et créer votre utilisateur administrateur.
  * https://plugins.jenkins.io/
  * https://www.blazemeter.com/blog/top-jenkins-plugins-you-cant-miss-in-2018
  * http://morschi.com/2015/07/22/setup-jenkins-to-build-python-projects-with-tests/
+ * https://zeroturnaround.com/rebellabs/top-10-jenkins-featuresplugins/
 
 ## 2. Premiers tests  
 > fichierTest.py et testScript1.sh  
