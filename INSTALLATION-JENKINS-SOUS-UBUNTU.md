@@ -29,7 +29,7 @@
 > sudo apt-get install python -y
 >  
 >### #Installer Pip
-> sudo apt-get install pip -y
+> sudo apt-get install python-pip -y
 >  
 >### #Installer Python-Jenkins
 > sudo pip install python-jenkins
