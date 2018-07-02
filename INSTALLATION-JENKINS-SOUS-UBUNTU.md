@@ -26,7 +26,7 @@
 > sudo apt install jenkins
 >  
 >### #Installer Python
-> $ sudo apt-get install python -y
+> sudo apt-get install python -y
 >  
 >### #Installer Python-Jenkins
 > sudo pip install python-jenkins
