@@ -30,5 +30,9 @@
 >  
 > __Ensuite, vous pouvez vérifier avec votre navigateur en faisant la requête suivant :__  
 > http://adresseip  
+>  
+## #Sources
+> https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-ubuntu-18-04  
+
 
 
