@@ -44,7 +44,7 @@
 > systemctl status jenkins  
 >  
 >### #Accéder à votre serveur virtuel via un navigateur de la machine hôte et le port 8080 pour ouvrir Jenkins
-> Pour commencer avec Jenkins, ouvrir dans votre client hôte, un navigateur avec l'ip serveur et le port 8080. Exemple: http://http://192.168.0.218:8080. Puis, se connecter avec votre identifiant et la clé administrateur.
+> Pour commencer avec Jenkins, ouvrir dans votre client hôte, un navigateur avec l'ip serveur et le port 8080. Exemple: http://http://adresseIP:8080. Puis, se connecter avec votre identifiant et la clé administrateur.
 Paramétrer et créer votre utilisateur administrateur.  
 
 
