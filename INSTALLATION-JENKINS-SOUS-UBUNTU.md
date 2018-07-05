@@ -98,6 +98,20 @@ Paramétrer et créer votre utilisateur administrateur.
 ## # Sources
  * https://www.twilio.com/blog/2016/12/http-requests-in-python-3.html
  * https://stackoverflow.com/questions/990754/how-to-leave-exit-deactivate-a-python-virtualenv
+ * http://python-guide-pt-br.readthedocs.io/fr/latest/dev/virtualenvs.html
+
+## 3. Tests sur le blog Django de Juan Wolf  
+  
+> _Après installation des outils, installation du code source sur /var/www/html :_  
+> git clone https://github.com/juanwolf/django_blog.git
+  
+> _Création d'un environnement virtuel pour python 3_
+
+  
+## # Sources  
+ * https://github.com/juanwolf/django_blog  
+ * https://blog.juanwolf.fr/post/programming/continuous-integration-django-jenkins/
+  
 
 ## 3. Pipeline  
 > Créer ses propres vues  
