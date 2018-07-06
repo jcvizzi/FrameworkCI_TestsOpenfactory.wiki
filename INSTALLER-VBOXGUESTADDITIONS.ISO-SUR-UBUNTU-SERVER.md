@@ -12,5 +12,11 @@
 > sudo apt-get build-essential linux-headers-`uname -r` dkms
 > sudo sh -c 'echo "deb http://download.virtualbox.org/virtualbox/debian bionic non-free contrib" >> /etc/apt/sources.list.d/virtualbox.org.list'
 >  
+
+### A revoir **********************************
+>  
 ## #Sources
-> https://www.ubuntuupdates.org/ppa/virtualbox.org_contrib
+> https://www.ubuntuupdates.org/ppa/virtualbox.org_contrib  
+> https://askubuntu.com/questions/958110/failed-to-start-lsb-virtualbox-linux-kernel-module  
+> https://forum.ubuntu-fr.org/viewtopic.php?id=1891131
+> https://askubuntu.com/questions/573596/unable-to-install-guest-additions-cd-image-on-virtual-box
