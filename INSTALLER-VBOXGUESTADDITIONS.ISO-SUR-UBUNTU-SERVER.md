@@ -13,7 +13,9 @@
 > sudo sh -c 'echo "deb http://download.virtualbox.org/virtualbox/debian bionic non-free contrib" >> /etc/apt/sources.list.d/virtualbox.org.list'
 >  
 
-### A revoir **********************************
+### A revoir *************
+> __ >>> Plus simple, passer par le protocole ssh et utiliser le terminal local pour se connecter au serveur.__
+
 >  
 ## #Sources
 > https://www.ubuntuupdates.org/ppa/virtualbox.org_contrib  
