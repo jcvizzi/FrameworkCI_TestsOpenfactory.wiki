@@ -100,7 +100,7 @@ Paramétrer et créer votre utilisateur administrateur.
  * https://stackoverflow.com/questions/990754/how-to-leave-exit-deactivate-a-python-virtualenv
  * http://python-guide-pt-br.readthedocs.io/fr/latest/dev/virtualenvs.html
 
-## 3. Tests sur le blog Django de Juan Wolf  
+## 4. Tests sur le blog Django de Juan Wolf  
   
 > _Après installation des outils, installation du code source sur /var/www/html :_  
 > git clone https://github.com/juanwolf/django_blog.git  
@@ -113,17 +113,18 @@ Paramétrer et créer votre utilisateur administrateur.
  * https://blog.juanwolf.fr/post/programming/continuous-integration-django-jenkins/
  * https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-18-04  
  * https://doc.ubuntu-fr.org/postgresql  
- * https://www.postgresql.org/docs/10/static/app-dropuser.html
+ * https://www.postgresql.org/docs/10/static/app-dropuser.html  
+ * https://docs.sentry.io/server/config/
 >  
 >  
 > ***************************************************************************************** 
-## 3. Pipeline  
+## 5. Pipeline  
 > Créer ses propres vues  
 
 ## # Sources
  * https://jenkins.io/doc/book/pipeline/getting-started/
 
-## 4. Gestion des vues  
+## 6. Gestion des vues  
 > Créer ses propres vues  
 
 ## # Sources
