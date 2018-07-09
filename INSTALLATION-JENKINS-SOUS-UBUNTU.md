@@ -103,16 +103,20 @@ Paramétrer et créer votre utilisateur administrateur.
 ## 3. Tests sur le blog Django de Juan Wolf  
   
 > _Après installation des outils, installation du code source sur /var/www/html :_  
-> git clone https://github.com/juanwolf/django_blog.git
+> git clone https://github.com/juanwolf/django_blog.git  
   
-> _Création d'un environnement virtuel pour python 3_
-
+> _Création d'un environnement virtuel pour python 3_  
+> _Installation de la base de données PostgreSQL__  
   
 ## # Sources  
  * https://github.com/juanwolf/django_blog  
  * https://blog.juanwolf.fr/post/programming/continuous-integration-django-jenkins/
-  
-
+ * https://www.digitalocean.com/community/tutorials/how-to-install-and-use-postgresql-on-ubuntu-18-04  
+ * https://doc.ubuntu-fr.org/postgresql  
+ * https://www.postgresql.org/docs/10/static/app-dropuser.html
+>  
+>  
+> ***************************************************************************************** 
 ## 3. Pipeline  
 > Créer ses propres vues  
 
